@@ -1,0 +1,11 @@
+{
+  "package": "magpie-intern-ai",
+  "name": "书生·端砚 Intern InkStone",
+  "providers": [
+    "duanyan"
+  ],
+  "summary": {
+    "en": "Intern InkStone from Shanghai AI Laboratory, exposed as the single duanyan provider: session or API-key sign-in, a live catalog, key auto-issued from the session, credit windows, and Anthropic/SystemOne routing for claude models.",
+    "zh": "上海人工智能实验室的书生·端砚，只暴露一个 duanyan 供应商：登录态或 API key 二选一，模型目录实时拉，登录态能自动签出 key 并读额度窗口，claude 系模型自动走 Anthropic/SystemOne。"
+  }
+}
