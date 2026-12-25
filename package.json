@@ -1,4 +1,5 @@
 {
+  "author": "johorion",
   "name": "@johorion/magpie-intern-ai",
   "version": "0.3.2",
   "description": "书生·端砚（Intern InkStone）在 magpie / OpenCode 里的供应商实现：用本机登录态就能自动签出 API key 并读到额度，手工填 key 也照样能用；普通模型走 OpenAI 兼容协议，claude 系自动切到 Anthropic / SystemOne。",
